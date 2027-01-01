@@ -31,17 +31,6 @@ In this project, each pixel is treated as a data point with three features:
 - Green (G)
 - Blue (B)
 
-The algorithm minimizes the within-cluster sum of squared distances:
-
-\[
-J = \sum_{i=1}^{K}\sum_{x \in C_i} ||x-\mu_i||^2
-\]
-
-Where:
-- `K` = Number of clusters
-- `Cᵢ` = Pixels belonging to cluster i
-- `μᵢ` = Centroid of cluster i
-
 ## 🛠️ Technologies Used
 
 - Python
