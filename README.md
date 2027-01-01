@@ -44,14 +44,14 @@ In this project, each pixel is treated as a data point with three features:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone https://github.com/akshatsinghnegi/Pixate.git
+cd Pixate
 ```
 
 Install the required libraries:
 
 ```bash
-pip install numpy matplotlib scikit-learn pillow
+pip install numpy matplotlib 
 ```
 
 ## 🚀 Usage
@@ -67,7 +67,7 @@ Use the available command-line arguments to specify the input image, output loca
 Example:
 
 ```bash
-python main.py --input image.jpg --output pixelated.png --clusters 8
+ python main.py --file img4.jpeg --groups 32 --iter 10 --format png
 ```
 
 *Note: Adjust the argument names according to your implementation.*
