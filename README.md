@@ -8,7 +8,9 @@ This project uses the K-Means clustering algorithm to reduce the colour palette 
 
 K-Means groups similar pixel colours into clusters and replaces each pixel's original colour with the colour of its assigned cluster's centroid.
 
-By controlling the number of clusters (`K`), you can control the number of distinct colours in the resulting image.
+By controlling the number of clusters (groups), you can control the number of distinct colours in the resulting image.
+
+<img width="1920" height="1080" alt="compressed" src="https://github.com/user-attachments/assets/3a7ecb34-17cd-4ab4-984f-85ced759685c" />
 
 ## ⚙️ How It Works
 
@@ -36,8 +38,6 @@ In this project, each pixel is treated as a data point with three features:
 - Python
 - NumPy
 - Matplotlib
-- Scikit-learn
-- Pillow (PIL)
 
 ## 📥 Installation
 
@@ -73,15 +73,26 @@ Example:
 *Note: Adjust the argument names according to your implementation.*
 
 ## 🖼️ Results
+Orignal image :
+<img width="1600" height="953" alt="img4" src="https://github.com/user-attachments/assets/2035f47e-a244-4dda-bcca-4de316a75e76" />
+
+Pixated image :
+<img width="1600" height="953" alt="compressed" src="https://github.com/user-attachments/assets/49d6a101-03c9-4e87-8ce0-0ce7030918b7" />
+
+Orignal image :
+<img width="501" height="550" alt="image" src="https://github.com/user-attachments/assets/f2ff8ae0-15fa-46a9-b53b-033c7a7a7866" />
+
+Pixated image :
+<img width="501" height="550" alt="compressed2" src="https://github.com/user-attachments/assets/0c68eb65-d9fb-4d3b-a560-cef1e6f60b02" />
 
 The output depends on the selected number of clusters.
 
 | Number of clusters | Expected effect |
 |---|---|
-| K = 4 | Very limited colour palette |
-| K = 8 | More colour variation |
-| K = 16 | Greater colour detail |
-| K = 32 | More subtle colour reduction |
+| groups = 4 | Very limited colour palette |
+| groups = 8 | More colour variation |
+| groups = 16 | Greater colour detail |
+| groups = 32 | More subtle colour reduction |
 
 ## 🔮 Future Improvements
 
