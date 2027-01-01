@@ -79,6 +79,7 @@ Orignal image :
 Pixated image :
 <img width="1600" height="953" alt="compressed" src="https://github.com/user-attachments/assets/49d6a101-03c9-4e87-8ce0-0ce7030918b7" />
 
+
 Orignal image :
 <img width="501" height="550" alt="image" src="https://github.com/user-attachments/assets/f2ff8ae0-15fa-46a9-b53b-033c7a7a7866" />
 
